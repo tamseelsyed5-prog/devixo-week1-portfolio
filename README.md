@@ -34,7 +34,7 @@ teal and orange accents. No CSS frameworks, UI libraries, templates or JavaScrip
 ## Project Structure
 
 ```
-portfolio/
+devixo-week1-portfolio/
 ├── index.html              # All page content (semantic HTML5)
 ├── style.css               # All styling (pure CSS3)
 ├── images/
