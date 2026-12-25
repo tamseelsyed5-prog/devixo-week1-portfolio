@@ -78,7 +78,7 @@ Full-page screenshots: [desktop](screenshots/desktop-full-page.png), [tablet](sc
    ```bash
    git clone https://github.com/tamseelsyed5-prog/devixo-week1-portfolio.git
    ```
-2. Open the `portfolio` folder.
+2. Open the `devixo-week1-portfolio` folder.
 3. Double-click `index.html` to open it in any modern browser (Chrome, Edge, Firefox).
 4. Optional: in VS Code, right-click `index.html` and choose **Open with Live Server**.
 
